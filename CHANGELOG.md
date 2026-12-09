@@ -1,9 +1,17 @@
 # Changelog
 
-<!-- latest_release -->
+<!-- latest_release 19.0.154 -->
+## [v19.0.154](https://github.com/chef/knife/tree/v19.0.154) (2026-12-09)
+
+#### Merged Pull Requests
+- CHEF-46270 - Update Rack and Addressable dependencies [#239](https://github.com/chef/knife/pull/239) ([nikhil2611](https://github.com/nikhil2611))
 <!-- latest_release -->
 
-<!-- release_rollup -->
+<!-- release_rollup since=19.0.153 -->
+### Changes not yet released to rubygems.org
+
+#### Merged Pull Requests
+- CHEF-46270 - Update Rack and Addressable dependencies [#239](https://github.com/chef/knife/pull/239) ([nikhil2611](https://github.com/nikhil2611)) <!-- 19.0.154 -->
 <!-- release_rollup -->
 
 <!-- latest_stable_release -->

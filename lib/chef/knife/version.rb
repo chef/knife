@@ -17,6 +17,6 @@
 class Chef
   class Knife
     KNIFE_ROOT = File.expand_path("../..", __dir__)
-    VERSION = "19.0.153".freeze
+    VERSION = "19.0.154".freeze
   end
 end
