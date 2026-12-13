@@ -344,7 +344,11 @@ class Chef
 
       # Classic sudo prints the -p prompt verbatim. sudo-rs, the default sudo on
       # Ubuntu 25.10 and later, wraps it as "[sudo: <prompt>] Password:".
-      SUDO_PASSWORD_PROMPT = /^(\[sudo: )?knife sudo password: /
+      #
+      # Guard the definition: plugins may require this file before the
+      # subcommand loader loads it again with Kernel.load, which would
+      # otherwise emit "already initialized constant" warnings.
+      SUDO_PASSWORD_PROMPT = /^(\[sudo: )?knife sudo password: / unless defined?(SUDO_PASSWORD_PROMPT)
 
       def sudo_password_prompt?(data)
         SUDO_PASSWORD_PROMPT.match?(data)
